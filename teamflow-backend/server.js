@@ -6,6 +6,7 @@ const authRoutes = require('./routes/authRoutes');
 const congeRoutes = require('./routes/congeRoutes');
 const missionRoutes = require('./routes/missionRoutes');
 const rapportRoutes = require('./routes/rapportRoutes');
+const aiRoutes = require('./routes/aiRoutes');
 
 
 const app = express();
@@ -30,6 +31,7 @@ app.use('/api/auth', authRoutes);
 app.use('/api/conges', congeRoutes);
 app.use('/api/missions', missionRoutes);
 app.use('/api/rapports', rapportRoutes);
+app.use('/api/ai', aiRoutes);
 
 
 app.use((req, res) => {
