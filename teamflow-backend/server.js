@@ -4,6 +4,7 @@ const cors = require('cors');
 const connectDB = require('./config/db');
 const authRoutes = require('./routes/authRoutes');
 const congeRoutes = require('./routes/congeRoutes');
+const missionRoutes = require('./routes/missionRoutes');
 
 const app = express();
 
@@ -25,6 +26,7 @@ app.get('/api/health', (req, res) => {
 
 app.use('/api/auth', authRoutes);
 app.use('/api/conges', congeRoutes);
+app.use('/api/missions', missionRoutes);
 
 app.use((req, res) => {
   res.status(404).json({ message: 'Route not found' });
