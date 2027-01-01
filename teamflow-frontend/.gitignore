@@ -1,0 +1,8 @@
+cd C:\Users\emna\Desktop\teamflow\teamflow-frontend
+@"
+node_modules/
+.env
+.env.local
+dist/
+*.log
+"@ | Out-File -Encoding utf8 .gitignore
